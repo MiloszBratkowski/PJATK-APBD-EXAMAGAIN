@@ -1,4 +1,4 @@
-﻿namespace Caas1.Entities;
+﻿namespace PJATKZMIANANAZWY.Entities;
 
 public class Purchase_History
 {

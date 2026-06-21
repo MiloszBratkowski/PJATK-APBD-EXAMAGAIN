@@ -1,8 +1,8 @@
-﻿using Caas1.DTOs;
-using Caas1.Services;
+﻿using PJATKZMIANANAZWY.DTOs;
 using Microsoft.AspNetCore.Mvc;
+using PJATKZMIANANAZWY.Services;
 
-namespace Caas1.Controllers;
+namespace PJATKZMIANANAZWY.Controllers;
 
 [ApiController]
 [Route("api/customers")]

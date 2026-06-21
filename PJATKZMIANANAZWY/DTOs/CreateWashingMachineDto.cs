@@ -1,4 +1,4 @@
-﻿namespace Caas1.DTOs;
+﻿namespace PJATKZMIANANAZWY.DTOs;
 
 public class CreateWashingMachineDto
 {

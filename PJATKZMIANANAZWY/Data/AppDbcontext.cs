@@ -1,7 +1,7 @@
-﻿using Caas1.Entities;
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
+using PJATKZMIANANAZWY.Entities;
 
-namespace Caas1.Data;
+namespace PJATKZMIANANAZWY.Data;
 
 public class AppDbcontext : DbContext
 {
@@ -18,6 +18,12 @@ public class AppDbcontext : DbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
+        modelBuilder.Entity<Washing_Machine>().ToTable("Washing_Machine");
+        modelBuilder.Entity<Available_Program>().ToTable("Available_Program");
+        modelBuilder.Entity<Entities.Program>().ToTable("Program");
+        modelBuilder.Entity<Purchase_History>().ToTable("Purchase_History");
+        modelBuilder.Entity<Customer>().ToTable("Customer");
+        
         modelBuilder.Entity<Washing_Machine>().HasKey(e => e.Washing_MachineId);
         modelBuilder.Entity<Available_Program>().HasKey(e => e.AvailableProgramId);
         modelBuilder.Entity<Entities.Program>().HasKey(e => e.ProgramId);

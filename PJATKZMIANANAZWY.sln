@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caas1", "Caas1\Caas1.csproj", "{EC95D8D3-D0ED-49FB-AF60-76944CAD0665}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PJATKZMIANANAZWY", "PJATKZMIANANAZWY\PJATKZMIANANAZWY.csproj", "{EC95D8D3-D0ED-49FB-AF60-76944CAD0665}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
